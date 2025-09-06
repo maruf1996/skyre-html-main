@@ -1,0 +1,185 @@
+@use '../root/variables' as *;
+@use '../root/mixins' as *;
+
+/* --------------------------------------------
+    Template Default Fonts & Fonts Styles
+ ---------------------------------------------- */ 
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+$body-font: "Rajdhani", sans-serif;
+$fa: "Font Awesome 6 Pro";
+
+body {
+    font-family: $body-font;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 26.1px;
+    color: $black;
+    background-color: $white;
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+    @include transition;
+}
+
+
+h1 {
+    color: var(--White, #FFF);
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: Rajdhani;
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 75px;
+    text-transform: uppercase;
+    @include breakpoint(max-xxl) {
+        font-size: 50px;
+    }
+    @include breakpoint(max-md) {
+        font-size: 45px; 
+    }
+}
+
+h2 {
+    color: var(--900, #000);
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: Rajdhani;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 47.53px;
+    text-transform: uppercase;
+    @include breakpoint(max-xxl) {
+        font-size: 42px;
+    }
+    @include breakpoint(max-md) {
+        font-size: 35px; 
+    }
+}
+
+h3 { 
+    color: var(--900, #000);
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: Rajdhani;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 140%;
+    text-transform: uppercase;
+
+    @include breakpoint (max-md) {
+        font-size: 22px;
+    } 
+}
+
+h4 {
+    color: $title-color;
+    font-family:$body-font;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 30px;
+    letter-spacing: -0.48px;
+    text-transform: uppercase;
+    @include breakpoint(max-xxl) {
+        font-size: 20px;
+    }
+}
+
+h5 {
+    color: var(--800, #7C7B7B);
+    font-family: Rajdhani;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 18px;
+}
+
+h6 {
+    color: var(--900, #000);
+    font-family: Rajdhani;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 18px; 
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+
+p{
+    margin: 0px;
+    @include transition;
+    color: var(--800, #7C7B7B);
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: Rajdhani;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26.1px;
+}
+span {
+    margin: 0px;
+    @include transition;
+    color: $black;
+    font-feature-settings: 'liga' off, 'clig' off;
+    font-family: Rajdhani;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26.1px;
+}
+
+a {
+    text-decoration: none;
+    outline: none !important;
+    cursor: pointer;
+ color: $black;
+
+}
+
+
+
+span {
+    margin: 0px;
+    @include transition;
+}
+.fs-15{
+ 
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+ 
+color: $black;
+}
+.fs-30{
+    color: var(--900, #000);
+    font-family: Rajdhani;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 18px; 
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+.fs-24{
+ 
+font-weight: 700;
+font-size: 24px;
+line-height: 140%;
+text-transform: uppercase;
+ color: $black;
+}

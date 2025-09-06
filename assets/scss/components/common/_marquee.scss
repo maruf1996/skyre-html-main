@@ -1,0 +1,252 @@
+@use '../../root' as *;
+@use '../../utilities' as *;
+.marque{
+	overflow-x: clip;
+}
+.marque-section {
+	&-2 {
+		transform: rotate(1deg);
+		z-index: 9;
+		position: relative;
+		background-color: $white;
+		top: -32px;
+
+		& .marquee {
+			&-wrapper {
+				height: 110px;
+				padding-top: 12px;
+			}
+
+			&-item {
+				span {
+					font-weight: 700;
+					font-size: 48px;
+					line-height: .99;
+					text-transform: uppercase;
+					text-align: center;
+					color: $black;
+					padding: 0 40px;
+				}
+			}
+		}
+		@include breakpoint (max-md) {
+           display: none;
+        }
+	}
+
+	&-3 {
+
+		transform: rotate(6deg);
+		z-index: 10;
+		position: relative;
+		background-color: var(--theme);
+
+		left: -10px;
+		top: -148px;
+		overflow-x: hidden;
+		width: calc(100% + 25px);
+
+
+		& .marquee {
+			&-wrapper {
+
+				padding-top: 20px;
+				background: transparent;
+			}
+
+			&-item {
+				span {
+					font-weight: 700;
+					font-size: 48px;
+					line-height: .99;
+					text-transform: uppercase;
+					text-align: center;
+					color: $white;
+					padding: 0 40px;
+				}
+			}
+		}
+		@include breakpoint (max-md) {
+			margin-top:  80px ;
+			transform: rotate(0deg);
+			left: -0;
+		top: 0;
+		width: 100%;
+		 }
+	}
+	&-4{
+	
+			transform: rotate(-3deg);
+			z-index: 10;
+			position: relative;
+			
+			left: -10px;
+			bottom: -100px;
+			overflow-x: hidden;
+			background-color: $theme-color;
+			width: calc(100% + 25px);
+		& .marquee {
+			&-wrapper {
+		margin-bottom: -2px;
+		padding-top: 18px;
+				background: transparent;
+			}
+
+			&-item {
+				
+				span {
+					font-weight: 700;
+					font-size: 48px;
+					line-height: .99;
+					text-transform: uppercase;
+					text-align: center;
+					color: $white;
+					padding: 0 40px;
+					@include breakpoint (max-md) {
+						font-size: 30px;
+					}
+					@include breakpoint (max-xxl) {
+						font-size: 40px;
+					}
+			 
+				}
+			}
+		}
+		@include breakpoint (max-md) {
+			margin-top:  80px ;
+			transform: rotate(0deg);
+			left: -0;
+		top: 0;
+		width: 100%;
+		 }
+
+	}
+	&-5{
+	 
+		transform: rotate(2deg);
+		z-index: 9;
+		position: relative;
+		background-color: $white;
+		top: 4px;
+		overflow-x: hidden;
+
+		& .marquee {
+			&-wrapper {
+				height: 110px;
+				padding-top: 12px;
+			}
+
+			&-item {
+				span {
+					font-weight: 700;
+					font-size: 48px;
+					line-height: .99;
+					text-transform: uppercase;
+					text-align: center;
+					color: $black;
+					padding: 0 40px;
+				}
+			}
+		}
+		@include breakpoint (max-md) {
+           display: none;
+        }
+ 
+		 
+	 
+		 
+
+	}
+}
+
+.marque__title {
+	color: var(--Nutral-600, #1C1E26);
+	font-feature-settings: 'liga' off, 'clig' off;
+	font-family: Rajdhani;
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: 26.1px;
+}
+
+.marquee-wrapper {
+	position: relative;
+	overflow: hidden;
+	white-space: nowrap;
+	height: 90px;
+	padding-top: 50px;
+	background: $white;
+	z-index: 9;
+
+	.text-slider {
+		img {
+			margin-right: 0px;
+		}
+	}
+}
+
+
+.marquee-inner {
+	position: absolute;
+	display: inline-flex;
+	width: 200%;
+}
+
+.marquee-list {
+	float: left;
+	width: 50%;
+}
+
+.marquee-item {
+	float: left;
+	transition: animation 0.2s ease-out;
+
+	&.style-1 {
+		.text-slider {
+			padding-right: 101px;
+		}
+
+		.text-style {
+			@include transition;
+			background-image: linear-gradient($title-color, $title-color);
+			background-position: 0 95%;
+			background-repeat: no-repeat;
+			background-size: 0% 2px;
+			padding-right: 27px;
+
+			&:hover {
+				color: $theme-color2;
+				background-size: 100% 3px;
+				opacity: 0.7;
+			}
+		}
+	}
+}
+
+.marquee-inner.to-left {
+	animation: marqueeLeft 25s linear infinite;
+}
+
+@keyframes marqueeLeft {
+	0% {
+		left: 0;
+	}
+
+	100% {
+		left: -100%;
+	}
+}
+
+.marquee-inner.to-right {
+	animation: marqueeRight 25s linear infinite;
+}
+
+@keyframes marqueeRight {
+	0% {
+		right: 0;
+	}
+
+	100% {
+		right: -100%;
+	}
+}

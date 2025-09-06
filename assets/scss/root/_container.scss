@@ -1,0 +1,17 @@
+@use '../root/variables' as *;
+@use '../root/mixins' as *;
+
+/*----------------------------------------------
+    # Container  style here
+----------------------------------------------*/
+
+@media (min-width:1600px) { 
+    .container{
+        max-width: 1314px;
+    }
+    .row.g-4 {
+        --bs-gutter-x: 30px;
+        --bs-gutter-y: 30px;
+    }
+      
+}

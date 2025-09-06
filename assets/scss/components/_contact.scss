@@ -1,0 +1,100 @@
+@use '../root' as *;
+@use '../utilities' as *;
+
+.contact {
+
+
+    &-subtitle {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        color: $yellow;
+    }
+
+    &-btn{
+        padding: 20px 30px;
+width: 174px;
+border-radius: 5px;
+height: 63px;
+background-color: $yellow;
+display: inline-flex;
+align-items: center;
+ 
+& span{
+font-weight: 700;
+font-size: 15px;
+line-height: 153%;
+letter-spacing: 0.11em;
+text-transform: capitalize;
+color: $black;
+margin-right: 6px;
+}
+& i{
+    color: $black;
+    line-height: 2;
+}
+    }
+
+    &-info {
+        padding: 30px;
+        border: 1px solid $border-color;
+        @include breakpoint (max-xl) {
+            padding: 20px;
+          }
+        &-box {
+            padding: 30px;
+            background-color: $theme-color2;
+            display: flex;
+            align-items: center;
+margin-bottom: 30px;
+@include breakpoint (max-xl) {
+   padding: 20px;
+ }
+
+            &-icon {
+                min-width: 45px;
+                min-height: 45px;
+                max-height: 50px;
+                background-color: $theme-color;
+                line-height: 45px;
+                border-radius: 50%;
+                text-align: center;
+                margin-right: 15px;
+
+                & i {
+                    color: $white;
+                }
+            }
+        }
+    }
+
+    &-wrapper {
+        padding: 60px;
+        border: 1px solid $border-color;
+        @include breakpoint (max-xl) {
+            padding: 30px;
+          }
+   
+     
+    }
+
+    & input,
+    textarea {
+        border: 1px solid var(--200);
+        background-color: $theme-color2;
+        width: 100%;
+        padding: 20px 30px;
+        font-size: 18px;
+    }
+
+    &-map{
+        margin-bottom: -80px;
+        width: 100%;
+
+        & iframe{
+            width: 100%;
+        }
+    }
+}

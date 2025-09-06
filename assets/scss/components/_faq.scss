@@ -1,0 +1,122 @@
+@use '../root' as *;
+@use '../utilities' as *;
+
+
+/*----------------------------------------------
+    # Faq style here
+----------------------------------------------*/
+.faq1 {
+    &__live-link {
+        color: var(--Secondary, #C11425);
+        font-feature-settings: 'liga' off, 'clig' off;
+        font-family: Rajdhani;
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 18px;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding-top: 28px;
+    }
+}
+
+.faq-content {
+    margin-top: 35px;
+
+    .accordion-item {
+        background-color: $white;
+        border: none;
+        border-top: 1px solid $black;
+        &:last-child {
+            border-bottom: 1px solid $black;
+        }
+        &:not(:last-child) {
+            border-bottom: none;
+        }
+
+        .accordion-header {
+            .accordion-button {
+                padding: 57px 0px 15px;
+                border: none;
+                border-radius: 0;
+                box-shadow: none;
+                text-align: left;
+                background: $white;
+
+                color: var(--900, #000);
+                font-feature-settings: 'liga' off, 'clig' off;
+                font-family: Rajdhani;
+                font-size: 24px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 140%; 
+                text-transform: uppercase;
+            
+
+                &:after {
+                    font-weight: 500;
+                    transition: all 0.3s ease-in-out !important;
+                    background-image: url(../../assets/images/icon/plus-icon.svg);
+                    color: $theme-color;
+                }
+
+                &:not(.collapsed):after {
+                    background-image: url(../../assets/images/icon/minus-icon.svg);
+                    font-weight: 600;
+                    color: $theme-color;
+                    transform: rotate(0deg);
+                    -webkit-transform: rotate(0deg);
+                    -moz-transform: rotate(0deg);
+                    -ms-transform: rotate(0deg);
+                    -o-transform: rotate(0deg);
+}
+
+                &.collapsed {
+                    padding: 29px 0px;
+                    color: var(--900, #000);
+                }
+
+                &--bg {
+                    font-size: 24px;
+                    background-color: $white;
+                }
+
+            }
+        }
+
+        .accordion-collapse {
+            border: none;
+            .accordion-body {
+                padding-right: 30px;
+                padding-left: 0px;
+                padding-top: 0px;
+                padding-bottom: 30px;
+                background-color: $white;
+                max-width: 1100px;
+
+                color: var(--800, #7C7B7B);
+                font-feature-settings: 'liga' off, 'clig' off;
+                font-family: Rajdhani;
+                font-size: 18px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 26.1px; 
+
+                @include breakpoint (max-xxl) {
+                    padding-right: 50px;
+                }
+
+                @include breakpoint (max-lg) {
+                    padding-right: 30px;
+                }
+                &--bg {
+                    background-color: $white;
+                }
+            }
+        }
+    }
+}

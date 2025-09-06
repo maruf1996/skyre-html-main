@@ -1,0 +1,14 @@
+@use '../../root' as *;
+@use '../../utilities' as *;
+
+.fs-24 {
+	color: var(--900, #000);
+	font-feature-settings: "liga" off, "clig" off;
+	font-family: Rajdhani;
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: 140%;
+	text-transform: uppercase;
+	padding-bottom: 9px;
+}

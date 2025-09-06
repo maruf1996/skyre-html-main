@@ -1,0 +1,68 @@
+@use '../root' as *;
+@use '../utilities' as *;
+
+.subscribe1 {
+    position: relative;
+    &-wrapper {   
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+  
+        &-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 30px;
+    
+            &__text {
+                padding-bottom: 14px;
+                h2 {
+                    color: var(--White, #FFF);
+                    font-feature-settings: 'liga' off, 'clig' off;
+                    font-family: Rajdhani;
+                    font-size: 60px;
+                    font-weight: 700;
+                    line-height: 1;
+                    text-transform: uppercase;
+                    padding-bottom: 15px;
+                    @include breakpoint (xxl){
+                        padding-right: 45px;
+                    }
+                    span {
+                        color: var(--Secondary, #C11425);
+                        font-size: 60px;
+                        font-weight: 700;
+                        @include breakpoint (max-md){
+                            font-size: 40px;
+                            
+                            
+                            }       
+                    }
+        
+                    @include breakpoint (max-md){
+                    font-size:40px;
+               
+                    }       
+                }
+                p {
+                    color: var(--White, #FFF);
+                    font-feature-settings: 'liga' off, 'clig' off;
+                    font-family: Rajdhani;
+                    font-size: 18px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 26.1px; 
+                    opacity: 0.7;
+                }
+            }
+        }
+    }
+    &__shape {
+        position: absolute;
+        left: 41%;
+        top: 47%;
+        @include breakpoint (max-xl){
+            display: none;
+        }
+    }
+}

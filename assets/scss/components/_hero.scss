@@ -1,0 +1,778 @@
+@use '../root' as *;
+@use '../utilities' as *;
+
+
+.hero1 {
+    position: relative;
+    padding: 100px 0 80px 0px;
+
+    @include breakpoint (md) {
+        padding: 160px 0 112px;
+    }
+
+    @include breakpoint (max-md) {
+        padding: 160px 0 112px;
+    }
+
+    @include breakpoint (xl) {
+        padding: 100px 0 80px 0px;
+    }
+
+    // border-bottom: 70px solid $white;
+    &-background-image {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background-repeat: no-repeat;
+        background-size: cover;
+
+        &::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(272deg, rgba(38, 38, 38, 0.00) 2.59%, #262626 76.15%);
+            z-index: 1;
+        }
+    }
+
+    &-content {
+        position: relative;
+        z-index: 1;
+
+        &__title {
+            padding-bottom: 20px;
+
+            & h1 {
+                color: $white;
+                font-family: $body-font;
+                font-size: 60px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: 60px;
+                letter-spacing: -2px;
+                text-transform: uppercase;
+
+
+            }
+        }
+
+        &__desc {
+            padding-right: 0px;
+
+            @include breakpoint (xxl) {
+                padding-right: 80px;
+            }
+
+            p {
+                color: $border-color;
+                font-family: $body-font;
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 32px;
+                text-transform: none;
+            }
+        }
+
+        &__subtitle {
+            margin-bottom: 40px;
+
+            &__item {
+
+
+                padding: 8px 20px;
+                border-radius: 999px;
+                border: 1px solid var(--White, #FFF);
+                color: var(--White, #FFF);
+                font-family: Rajdhani;
+                font-style: normal;
+                font-weight: 600;
+                line-height: 18px;
+                letter-spacing: 1.2px;
+                text-transform: uppercase;
+
+
+
+            }
+
+        }
+    }
+
+
+    &-thumb {
+        overflow: hidden;
+
+        @include breakpoint (max-xxl) {
+            width: 96%;
+        }
+
+        &-imges {
+
+            margin-left: -80px;
+
+            @include breakpoint (max-xxl) {
+                margin-left: 0;
+            }
+
+            img {
+                @include breakpoint (max-xxl) {
+                    width: 90%;
+                }
+
+                @include breakpoint (max-lg) {
+                    width: 80%;
+                }
+
+                @include breakpoint (max-md) {
+                    width: 100%;
+                }
+            }
+        }
+
+        & img {
+            position: relative;
+            z-index: 1;
+        }
+
+        &-shape__one {
+
+
+            position: absolute;
+            top: -100px;
+            z-index: 0;
+            right: 254px;
+
+            @include breakpoint (max-xxl) {
+                width: 55%;
+                right: 141px;
+            }
+
+            @include breakpoint (max-lg) {
+                display: none;
+            }
+
+        }
+    }
+
+    &-client-review {
+        &__item__1 {
+
+
+            background-color: var(--white);
+            position: absolute;
+            top: 219px;
+            right: -171px;
+            padding: 12px 30px;
+
+
+            @include breakpoint (max-xxl) {
+                right: -152px;
+            }
+        }
+
+        &__item__2 {
+
+
+            background-color: #C11425;
+            position: absolute;
+            top: 337px;
+            right: -139px;
+            padding: 12px 30px;
+
+            @include breakpoint (max-xxl) {
+                right: -121px;
+            }
+
+            & h2 {
+                color: $white;
+            }
+
+            & span {
+                color: $white;
+            }
+        }
+    }
+
+    &-ellipse {
+        animation: rounded 5s infinite linear;
+        position: absolute;
+        bottom: 120px;
+        right: 275px;
+        z-index: 3;
+
+
+        @include breakpoint (max-xxl) {
+            display: none;
+        }
+
+        @keyframes rounded {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+
+        }
+
+        text {
+            fill: $white;
+            color: $white;
+            font-family: $body-font;
+
+            font-weight: 500;
+
+            font-size: 60px;
+            letter-spacing: 5px;
+        }
+
+        .circleText {
+
+
+            width: 164px;
+            height: 156px;
+            padding: 0px;
+            stroke-opacity: 0;
+
+            stroke-opacity: 0;
+        }
+    }
+
+    &-shape {
+        &-1 {
+
+            position: absolute;
+            right: 280px;
+            top: 160px;
+
+        }
+
+        &-2 {
+
+            position: absolute;
+            right: -100px;
+            bottom: 75px;
+
+        }
+
+        &-3 {
+
+            position: absolute;
+            top: 227px;
+            right: 170px;
+
+        }
+
+        &-4 {
+
+            position: absolute;
+            top: 360px;
+            right: 280px;
+
+        }
+
+        &-5 {
+
+            position: absolute;
+            top: 203px;
+            left: -100px;
+        }
+    }
+
+    // /* Swiper Pagination (Numbered) */
+    // .swiper-pagination {
+    //     display: none;
+    //     @include breakpoint (lg) {
+    //         display: flex;
+    //         z-index: 9;
+    //         flex-direction: column;
+    //         align-items: end;
+    //         justify-content: center;
+    //         gap: 42px;
+    //         top: 30%;
+    //         padding-right: 180px;
+    //     }  
+    // }
+
+    // .swiper-pagination-bullet {
+    //     width: 44px;
+    //     height: 44px;
+    //     border: 1px solid rgba(255, 255, 255);
+    //     border-radius: 50%;
+    //     display: flex;
+    //     align-items: center;
+    //     justify-content: center;
+    //     background-color: rgba(255, 255, 255, 0.10);
+    //     color: #FFF;
+    //     font-family: $body-font;
+    //     font-size: 18px;
+    //     font-style: normal;
+    //     font-weight: 400;
+    //     line-height: 30px; 
+    //     opacity: 1;
+    //     @include transition;
+    //     cursor: pointer;
+    //     position: relative;
+    // }
+
+    // // vertical line
+    // .swiper-pagination-bullet:not(:first-child):not(:last-child) {
+    //     &::before,
+    //     &::after {
+    //         content: "";
+    //         position: absolute;
+    //         width: 1px;
+    //         height: 30px;
+    //         background: linear-gradient(91deg, #F3604C -1.28%, rgba(255, 255, 255, 0.00) 96.61%);
+    //         left: 50%;
+    //         transform: translateX(-50%);
+    //     }
+
+    //     &::before {
+    //         bottom: 100%;
+    //     }
+
+    //     &::after {
+    //         top: 100%;
+    //     }
+    // }
+
+    // .swiper-pagination-bullet-active {
+    //     width: 44px;
+    //     height: 44px;
+    //     border: none;
+    //     border-radius: 50%;
+    //     display: flex;
+    //     align-items: center;
+    //     justify-content: center;
+    //     background-color: #F3604C;
+    //     color: #FFF;
+    //     font-family: $body-font;
+    //     font-size: 18px;
+    //     font-style: normal;
+    //     font-weight: 400;
+    //     line-height: 30px; 
+    // }
+
+    // .swiper-horizontal>.swiper-pagination-bullets, 
+    // .swiper-pagination-bullets.swiper-pagination-horizontal, 
+    // .swiper-pagination-custom, 
+    // .swiper-pagination-fraction {
+    //     bottom: 10px;
+    //     width: 0;
+    //     right: 0;
+    //     left: inherit;
+    // }
+
+}
+
+.hero2 {
+    padding: 105px 0 50px;
+    position: relative;
+    z-index: 2;
+
+
+    @include breakpoint (xxsmall) {
+        padding: 105px 0 90px;
+        background-color: $black;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    @include breakpoint (max-xxsmall) {
+        padding-top: 100px;
+        background-color: $black;
+    }
+
+    @include breakpoint (xl) {
+        padding: 55px 0 0;
+    }
+
+
+    @include breakpoint (xxl) {
+        padding: 105px 0 0px;
+    }
+
+    @include breakpoint (xxxl) {
+        padding: 99px 0 76px;
+    }
+
+    &-shape__three {
+        display: none;
+
+        @include breakpoint (xl) {
+            display: block;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+
+            img {
+                width: 100%;
+            }
+        }
+    }
+
+    &-content {
+        @include breakpoint (xxl) {
+            padding-top: 163px;
+        }
+
+        @include breakpoint (xl) {
+            padding-top: 163px;
+            padding-bottom: 163px;
+        }
+
+        @include breakpoint (max-xl) {
+            padding-top: 163px;
+            padding-bottom: 163px;
+        }
+
+        @include breakpoint (max-lg) {
+            padding-top: 100px;
+            padding-bottom: 50px;
+        }
+
+
+
+
+        position: relative;
+        z-index: 10;
+
+        &__title {
+            padding-bottom: 20px;
+
+            h1 {
+                color: $white;
+                font-family: $body-font;
+                font-size: 50px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: 60px;
+                letter-spacing: -2px;
+                text-transform: uppercase;
+
+                @include breakpoint (md) {
+                    font-size: 60px;
+                    line-height: 65px;
+                }
+
+                @include breakpoint (lg) {
+                    font-size: 80px;
+                    line-height: 90px;
+                }
+
+                @include breakpoint (xxl) {
+                    font-size: 100px;
+                    line-height: 106px;
+                }
+            }
+        }
+
+        &__desc {
+            padding-right: 0px;
+
+            @include breakpoint (xxl) {
+                padding-right: 80px;
+            }
+
+            h4 {
+                color: #CCCCCC;
+                font-family: $body-font;
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 32px;
+                text-transform: none;
+            }
+        }
+    }
+
+    &-thumb {
+        @include breakpoint (xl) {
+            padding-top: 97px;
+        }
+
+
+
+        z-index: 9;
+
+        &__img {
+            position: relative;
+
+            bottom: 0;
+            z-index: 4;
+
+
+
+            @include breakpoint (max-xl2) {
+                right: 0px;
+                position: absolute;
+
+            }
+
+            @include breakpoint (xxxl) {
+                right: 216px;
+                position: absolute;
+
+            }
+
+            @include breakpoint (max-xxl) {
+                right: 216px;
+                position: absolute;
+
+            }
+
+            @include breakpoint (max-xxxl) {
+                right: 0;
+                position: absolute;
+
+            }
+
+            @include breakpoint (max-xxl) {
+                right: -70px;
+                position: absolute;
+
+            }
+
+            @include breakpoint (max-xl) {
+                right: 0;
+                position: relative;
+
+            }
+
+
+
+
+            & img {
+                width: 90%;
+
+                @include breakpoint (max-xl2) {
+                    width: 70%;
+
+                }
+
+                @include breakpoint (max-xxxl) {
+                    width: 70%;
+
+                }
+
+                @include breakpoint (max-xl) {
+                    width: 100%;
+
+                }
+            }
+
+
+        }
+
+        &__img_1 {
+            position: absolute;
+            right: 0;
+            top: 0;
+            z-index: -1;
+
+            @include breakpoint (max-xl) {
+                display: none;
+            }
+        }
+
+        &__img_2 {
+            position: absolute;
+            left: 0;
+            top: 0;
+            z-index: 3;
+
+            @include breakpoint (max-xl) {
+                display: none;
+            }
+
+        }
+
+
+
+        &-shape__one {
+            display: none;
+
+            @include breakpoint (md) {
+                display: block;
+                position: absolute;
+                top: 27%;
+            }
+
+            @include breakpoint (xl) {
+                top: 36%;
+            }
+        }
+
+        &-shape__two {
+            display: none;
+
+            @include breakpoint (sm) {
+                display: block;
+                position: absolute;
+                top: -3%;
+                left: 43%;
+            }
+
+            @include breakpoint (xl) {
+                top: 10%;
+            }
+        }
+    }
+}
+
+.hero3 {
+    position: relative;
+    padding: 120px 0 50px;
+
+    @include breakpoint (md) {
+        padding: 130px 0 90px;
+    }
+
+    @include breakpoint (lg) {
+        padding: 160px 0 112px;
+    }
+
+    @include breakpoint (xl) {
+        padding: 227px 0 125px;
+    }
+
+    &__shape1 {
+        position: absolute;
+        border-radius: 461.675px;
+        background: #F3604C;
+        filter: blur(400px);
+        width: 450px;
+        height: 461.675px;
+        top: 20%;
+        left: 5%;
+        z-index: 1;
+    }
+
+    &__shape2 {
+        position: absolute;
+        border-radius: 461.675px;
+        background: #F3604C;
+        filter: blur(400px);
+        width: 450px;
+        height: 461.675px;
+        bottom: 15%;
+        right: 10%;
+        z-index: 1;
+    }
+
+    &__title {
+        position: relative;
+        z-index: 3;
+        padding-right: 0px;
+
+        @include breakpoint (xxl) {
+            padding-right: 30px;
+        }
+
+        h1 {
+            color: #262626;
+            font-family: $body-font;
+            font-size: 50px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: 60px;
+            letter-spacing: -2px;
+            text-transform: uppercase;
+
+            @include breakpoint (md) {
+                font-size: 60px;
+                line-height: 65px;
+            }
+
+            @include breakpoint (lg) {
+                font-size: 80px;
+                line-height: 90px;
+            }
+
+            @include breakpoint (xxl) {
+                font-size: 100px;
+                line-height: 106px;
+            }
+        }
+    }
+
+    &-content {
+        position: relative;
+        z-index: 5;
+        padding-left: 0px;
+        padding-right: 0px;
+
+        @include breakpoint (xl) {
+            padding-left: 67px;
+            padding-right: 0px;
+        }
+
+        @include breakpoint (xxl) {
+            padding-left: 97px;
+            padding-right: 45px;
+        }
+
+        &-profile {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding-bottom: 22px;
+
+            &__title {
+                h6 {
+                    color: $title-color;
+                    font-family: $body-font;
+                    font-size: 18px;
+                    font-style: normal;
+                    font-weight: 600;
+                    line-height: 20px;
+                    letter-spacing: -0.36px;
+                    text-transform: uppercase;
+                }
+            }
+        }
+    }
+
+    &-thumb {
+        padding-top: 15px;
+        position: relative;
+        z-index: 9;
+        border-radius: 20px;
+
+        @include breakpoint (xl) {
+            padding-top: 105px;
+        }
+
+        img {
+            border-radius: 20px;
+        }
+    }
+
+    &-brandLogo {
+        padding-top: 15px;
+
+        @include breakpoint (md) {
+            padding-top: 40px;
+        }
+
+        @include breakpoint (xl) {
+            padding-top: 73px;
+        }
+
+        &__title {
+            padding-bottom: 22px;
+
+            h6 {
+                color: $title-color;
+                text-align: center;
+                font-family: $body-font;
+                font-size: 18px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 30px;
+            }
+        }
+    }
+}

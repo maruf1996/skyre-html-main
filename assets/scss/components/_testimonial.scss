@@ -1,0 +1,84 @@
+@use "../root" as *;
+@use "../utilities" as *;
+
+.testimonial1 {
+  @media (max-width: 575px) {
+    &.section-padding {
+      padding: 80px 20px;
+    }
+  }
+  &-card {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    border: 1px solid var(--200, #ccc);
+    padding: 40px 55px;
+    @include breakpoint(max-lg) {
+      gap: 25px;
+      padding: 25px 20px;
+    }
+
+    &-thumb {
+      flex: none;
+      margin-top: -94px;
+      &__icon {
+        text-align: center;
+        margin-top: -40px;
+      }
+      @include breakpoint(max-lg) {
+        display: none;
+      }
+    }
+    &-content {
+      &__desc {
+        color: var(--900, #000);
+        font-feature-settings: "liga" off, "clig" off;
+        font-family: Rajdhani;
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 45px;
+        padding-bottom: 25px;
+        @include breakpoint(max-xl) {
+          font-size: 30px;
+          line-height: 38px;
+          padding-bottom: 15px;
+        }
+      }
+      &__star {
+        padding-bottom: 10px;
+        ul {
+          display: flex;
+          gap: 10px;
+          i {
+            color: var(--Primary, #ffc000);
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 900;
+            line-height: normal;
+          }
+        }
+      }
+      &__name {
+        color: var(--900, #000);
+        font-feature-settings: "liga" off, "clig" off;
+        font-family: Rajdhani;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 140%; /* 33.6px */
+        text-transform: uppercase;
+      }
+      &__role {
+        color: var(--900, #000);
+        font-feature-settings: "liga" off, "clig" off;
+        font-family: Rajdhani;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 26.1px; /* 145% */
+      }
+    }
+  }
+}

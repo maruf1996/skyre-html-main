@@ -1,0 +1,68 @@
+@use '../root' as *;
+@use '../utilities' as *;
+
+.feature1 {
+    padding-top: 250px;
+    @include breakpoint (max-lg){
+        padding-top: 80px;
+    }
+    &-card {
+        padding: 60px 155px 60px 60px;
+        border: 1px solid $border-color;
+        margin-bottom: -1px;
+        margin-left: -1px;
+        @include breakpoint (max-xxl){
+            padding: 60px;
+        }
+        @include breakpoint (max-md){
+            padding: 30px;
+        }
+        &__icon {
+            padding-bottom: 27px;
+        }
+        &__title {
+            color: var(--900, #000);
+            font-feature-settings: 'liga' off, 'clig' off;
+            font-family: Rajdhani;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 140%;
+            text-transform: uppercase;
+            padding-bottom: 9px;
+        }
+        &__desc {
+            color: var(--800, #7C7B7B);
+            font-feature-settings: 'liga' off, 'clig' off;
+            font-family: Rajdhani;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 26.1px; 
+        }
+    }
+
+    &-hero{
+   
+            padding: 0;
+            transform: translateY(-50%);
+            z-index: 99;
+            position: relative;
+            @include breakpoint (max-lg) {
+                transform: translateY(-15%);
+            }
+            @include breakpoint (max-md) {
+                transform: translateY(0);
+                padding: 120px 0;
+            }
+  
+       & .feature1-card{
+            padding: 40px 30px;
+            background-color: $white;
+            @include breakpoint (max-lg) {
+               margin-bottom: 30px;
+            }
+        }
+    }
+}
+

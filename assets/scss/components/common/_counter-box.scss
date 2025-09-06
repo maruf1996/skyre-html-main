@@ -1,0 +1,77 @@
+@use '../../root' as *;
+@use '../../utilities' as *;
+
+.counter {
+    &__text {
+        padding-bottom: 60px;
+
+        p {
+            color: var(--800, #7C7B7B);
+            font-feature-settings: 'liga' off, 'clig' off;
+            font-family: Rajdhani;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 26.1px;
+        }
+    }
+
+    &-item {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 168px;
+
+        @include breakpoint (max-xxl) {
+            gap: 117px;
+        }
+
+        @include breakpoint (max-xl) {
+            gap: 58px;
+        }
+
+        &-box {
+            width: 190px;
+
+            @include breakpoint (max-xs) {
+                width: 184px;
+              margin: 0 auto;
+            }
+
+            &__value {
+                font-weight: 700;
+                font-size: 60px;
+                text-transform: uppercase;
+       
+
+                span {
+                    color: var(--900, #000);
+                    font-feature-settings: 'liga' off, 'clig' off;
+                    font-family: Rajdhani;
+                    font-size: 60px;
+                    font-style: normal;
+                    font-weight: 700;
+                    line-height: 75px;
+                    text-transform: uppercase;
+
+                    @include breakpoint (max-md) {
+                        font-size: 54px;
+                    }
+                }
+            }
+
+            &__label {
+                p {
+                    color: var(--900, #000);
+                    font-feature-settings: 'liga' off, 'clig' off;
+                    font-family: Rajdhani;
+                    font-size: 18px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 26.1px;
+                }
+            }
+        }
+
+    }
+}
